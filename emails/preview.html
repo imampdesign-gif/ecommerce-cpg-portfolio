@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiverr Portfolio QA Studio — 4 Responsive Email Templates</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0F0F0E;
+      color: #F3F0EA;
+      min-height: 100vh;
+      padding: 24px 24px 48px;
+    }
+    .topbar {
+      max-width: 1180px;
+      margin: 0 auto 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #262522;
+    }
+    .title-group h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+    .title-group p {
+      font-size: 13px;
+      color: #A49E92;
+      margin-top: 4px;
+    }
+    .template-tabs {
+      max-width: 1180px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid #2E2C28;
+      background: #181715;
+      color: #B4AEA2;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover {
+      border-color: #D96B27;
+      color: #F3F0EA;
+    }
+    .tab-btn.active {
+      background: #F3F0EA;
+      border-color: #F3F0EA;
+      color: #141413;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button.ctrl-btn, .raw-link {
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #383530;
+      background: #1C1B19;
+      color: #F3F0EA;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    button.ctrl-btn:hover, .raw-link:hover {
+      background: #282623;
+      border-color: #D96B27;
+    }
+    button.ctrl-btn.active {
+      background: #D96B27;
+      border-color: #D96B27;
+      color: #FFFFFF;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #1E1D1B;
+      border: 1px solid #33312C;
+      color: #D9D3C7;
+    }
+    .badge.accent {
+      border-color: #D96B27;
+      color: #F08A4B;
+    }
+    .stage {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(672px, 1fr) 395px;
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1180px) {
+      .stage {
+        grid-template-columns: 1fr;
+      }
+    }
+    .frame-card {
+      background: #181715;
+      border: 1px solid #2A2824;
+      border-radius: 14px;
+      overflow: hidden;
+      min-width: 0;
+    }
+    .frame-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 16px;
+      background: #1E1D1B;
+      border-bottom: 1px solid #2A2824;
+      font-size: 12px;
+      color: #B4AEA2;
+    }
+    .frame-header strong {
+      color: #F3F0EA;
+    }
+    .desktop-wrap {
+      padding: 16px;
+      background: #121210;
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+    iframe {
+      border: 0;
+      background: #F3F0EA;
+      border-radius: 8px;
+      display: block;
+    }
+    #desktopFrame {
+      width: 640px;
+      height: 1180px;
+    }
+    .phone-wrap {
+      padding: 18px 10px 24px;
+      background: #121210;
+      display: flex;
+      justify-content: center;
+    }
+    .phone-bezel {
+      border: 8px solid #2B2925;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+    #mobileFrame {
+      width: 375px;
+      height: 1180px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title-group">
+      <h1>Email Portfolio QA Studio (4 Showcase Templates)</h1>
+      <p id="activeSubtitle">01 · KŌBŌ Series 04 — E-Commerce Launch &amp; Promo Template</p>
+    </div>
+    <div class="badges">
+      <span class="badge accent">Tabular + Inline CSS</span>
+      <span class="badge">MSO Ghost Tables &amp; VML</span>
+      <span class="badge">Dark Mode + Logo Swap</span>
+    </div>
+  </div>
+
+  <div class="template-tabs">
+    <div class="tab-group">
+      <button class="tab-btn active" type="button" data-src="email-template.html" data-desc="01 · KŌBŌ Series 04 — E-Commerce Launch &amp; Promo Template">01 · E-Commerce Promo (KŌBŌ)</button>
+      <button class="tab-btn" type="button" data-src="template-transactional.html" data-desc="02 · ARCFLOW #AF-8942 — Transactional Order Receipt &amp; Tax Invoice">02 · Transactional Invoice (ARCFLOW)</button>
+      <button class="tab-btn" type="button" data-src="template-newsletter.html" data-desc="03 · MERIDIAN Issue #42 — Corporate &amp; B2B Editorial Newsletter">03 · Corporate Newsletter (MERIDIAN)</button>
+      <button class="tab-btn" type="button" data-src="template-klaviyo-dtc.html" data-desc="04 · PAWKIN (ATM Behance) — Klaviyo DTC Pet Harness Campaign">04 · Klaviyo DTC Pet (PAWKIN ATM)</button>
+    </div>
+    <div class="controls">
+      <button id="toggleDark" class="ctrl-btn" type="button">Simulate Dark Mode</button>
+      <a id="rawLink" class="raw-link" href="email-template.html" target="_blank">Open Raw HTML &nearr;</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="frame-card">
+      <div class="frame-header">
+        <span><strong>Desktop Client</strong> (600px centered email)</span>
+        <span>Gmail / Apple Mail / Outlook</span>
+      </div>
+      <div class="desktop-wrap">
+        <iframe id="desktopFrame" src="email-template.html" title="Desktop Email Preview"></iframe>
+      </div>
+    </div>
+
+    <div class="frame-card">
+      <div class="frame-header">
+        <span><strong>Mobile Client</strong> (375px stacked)</span>
+        <span>iOS Mail / Gmail App</span>
+      </div>
+      <div class="phone-wrap">
+        <div class="phone-bezel">
+          <iframe id="mobileFrame" src="email-template.html" title="Mobile Email Preview"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('toggleDark');
+    const rawLink = document.getElementById('rawLink');
+    const subtitle = document.getElementById('activeSubtitle');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const frames = [document.getElementById('desktopFrame'), document.getElementById('mobileFrame')];
+    let darkSim = false;
+
+    const darkCssMap = {
+      'email-template.html': `
+        .dark-body { background-color: #121211 !important; }
+        .dark-card { background-color: #1D1D1B !important; }
+        .dark-surface { background-color: #262522 !important; }
+        .dark-border { border-color: #36342F !important; }
+        .dark-text { color: #F3F0EA !important; }
+        .dark-muted { color: #B4AEA2 !important; }
+        .dark-link { color: #F08A4B !important; }
+      `,
+      'template-transactional.html': `
+        .dark-body { background-color: #0B1120 !important; }
+        .dark-card { background-color: #111827 !important; }
+        .dark-surface { background-color: #1E293B !important; }
+        .dark-border { border-color: #293548 !important; }
+        .dark-text { color: #F1F5F9 !important; }
+        .dark-muted { color: #94A3B8 !important; }
+        .dark-link { color: #60A5FA !important; }
+        .dark-badge-green { background-color: #064E3B !important; color: #6EE7B7 !important; border-color: #065F46 !important; }
+        .dark-btn-outline { background-color: #1E293B !important; border-color: #334155 !important; color: #F1F5F9 !important; }
+      `,
+      'template-newsletter.html': `
+        .dark-body { background-color: #0D1412 !important; }
+        .dark-card { background-color: #151F1C !important; }
+        .dark-surface { background-color: #1D2B27 !important; }
+        .dark-border { border-color: #2A3D37 !important; }
+        .dark-text { color: #EDF2F0 !important; }
+        .dark-muted { color: #A6B8B1 !important; }
+        .dark-accent { color: #E2A64B !important; }
+      `,
+      'template-klaviyo-dtc.html': `
+        .dark-body { background-color: #0B1220 !important; }
+        .dark-card { background-color: #111827 !important; }
+        .dark-surface { background-color: #1E293B !important; }
+        .dark-ice { background-color: #17253B !important; }
+        .dark-border { border-color: #2A3B55 !important; }
+        .dark-text { color: #F1F5F9 !important; }
+        .dark-muted { color: #94A3B8 !important; }
+        .dark-accent { color: #38BDF8 !important; }
+        .dark-pill { background-color: #1E293B !important; border-color: #334155 !important; color: #E2E8F0 !important; }
+      `
+    };
+
+    let currentFile = 'email-template.html';
+
+    function applyDarkSimulation(doc, enable) {
+      if (!doc || !doc.head) return;
+      const id = 'qa-dark-sim';
+      let style = doc.getElementById(id);
+      if (enable) {
+        if (!style) {
+          style = doc.createElement('style');
+          style.id = id;
+          doc.head.appendChild(style);
+        }
+        style.textContent = (darkCssMap[currentFile] || '') + `
+          .light-img { display: none !important; }
+          .dark-img { display: block !important; max-height: none !important; overflow: visible !important; }
+        `;
+      } else if (style) {
+        style.remove();
+      }
+    }
+
+    frames.forEach(f => {
+      f.addEventListener('load', () => {
+        if (darkSim) applyDarkSimulation(f.contentDocument, true);
+      });
+    });
+
+    tabBtns.forEach(t => {
+      t.addEventListener('click', () => {
+        tabBtns.forEach(x => x.classList.remove('active'));
+        t.classList.add('active');
+        currentFile = t.dataset.src;
+        subtitle.innerHTML = t.dataset.desc;
+        rawLink.href = currentFile;
+        frames.forEach(f => { f.src = currentFile; });
+      });
+    });
+
+    btn.addEventListener('click', () => {
+      darkSim = !darkSim;
+      btn.classList.toggle('active', darkSim);
+      btn.textContent = darkSim ? 'Light Mode Preview' : 'Simulate Dark Mode';
+      frames.forEach(f => applyDarkSimulation(f.contentDocument, darkSim));
+    });
+  </script>
+</body>
+</html>

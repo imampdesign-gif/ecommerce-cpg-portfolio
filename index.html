@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imam Padilah (IP Creative) — Ecommerce, Email &amp; CPG Design Portfolio</title>
+  <meta name="description" content="Selected ecommerce design case studies by Imam Padilah (IP Creative): Klaviyo retention email systems, Meta paid social A/B creatives, CPG packaging labels, PDP graphics, and responsive HTML emails.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F5F2;
+      --surface: #FFFFFF;
+      --surface-muted: #EFECE6;
+      --ink: #111315;
+      --ink-secondary: #525860;
+      --ink-muted: #767D87;
+      --border: #E4E0D8;
+      --accent: #0F5132;
+      --accent-soft: #E9F4EE;
+      --accent-blue: #0369A1;
+      --shadow-sm: 0 2px 10px rgba(17, 19, 21, 0.04);
+      --shadow-md: 0 14px 36px rgba(17, 19, 21, 0.08);
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --max-w: 1240px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
+    button { font-family: inherit; }
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 245, 242, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      padding: 6px 2px;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: #262A2F; }
+
+    .btn-secondary {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+    .btn-secondary:hover { border-color: #B8B2A6; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .availability-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #16A34A;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(34px, 4.3vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+
+    .hero h1 .serif-accent {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-style: italic;
+      font-size: 1.08em;
+    }
+
+    .hero-copy {
+      margin: 0 0 28px;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .fact-item strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .fact-item span {
+      display: block;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    /* Hero Specimen Trio */
+    .specimen-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .specimen-stack {
+      display: grid;
+      gap: 14px;
+    }
+
+    .specimen-tile {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+    }
+
+    .specimen-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+
+    .specimen-tile.tall img {
+      aspect-ratio: 4 / 4.4;
+      object-position: top center;
+    }
+
+    .specimen-caption {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(17, 19, 21, 0.86);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    /* Section Shell */
+    .section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 16px;
+      max-width: 62ch;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      cursor: pointer;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    /* Case Study Blocks */
+    .cases-stack {
+      display: grid;
+      gap: 40px;
+    }
+
+    .case-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .case-block[hidden] { display: none; }
+
+    .case-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .case-meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--surface-muted);
+      color: var(--ink-secondary);
+    }
+
+    .pill.cpg { background: var(--accent-soft); color: var(--accent); }
+    .pill.dtc { background: #E0F2FE; color: var(--accent-blue); }
+
+    .case-title {
+      margin: 0 0 8px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .case-desc {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 15px;
+      max-width: 70ch;
+    }
+
+    .media-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .media-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .media-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shot-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .shot-trigger img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.2s ease;
+    }
+
+    .shot-trigger.square img { aspect-ratio: 1 / 1; }
+    .shot-trigger.tall-preview img {
+      aspect-ratio: 4 / 4.3;
+      object-position: top center;
+    }
+
+    .shot-trigger:hover img { transform: scale(1.018); }
+
+    .shot-cap {
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .shot-cap strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+
+    /* Sub-strip for 1080x1080 ads inside PAWKIN */
+    .sub-strip-title {
+      margin: 26px 0 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Live HTML Email Lab */
+    .lab-shell {
+      background: #14171A;
+      color: #F3F4F6;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid #262B31;
+      box-shadow: var(--shadow-md);
+    }
+
+    .lab-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 22px;
+      background: #1C2025;
+      border-bottom: 1px solid #2A3038;
+    }
+
+    .lab-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .lab-tab {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #323942;
+      background: #14171A;
+      color: #CBD5E1;
+      transition: all 0.15s ease;
+    }
+
+    .lab-tab:hover { border-color: #60A5FA; color: #FFFFFF; }
+    .lab-tab.active {
+      background: #FFFFFF;
+      border-color: #FFFFFF;
+      color: #111315;
+    }
+
+    .lab-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vp-toggle {
+      display: inline-flex;
+      background: #14171A;
+      border: 1px solid #323942;
+      border-radius: 8px;
+      padding: 3px;
+    }
+
+    .vp-btn {
+      cursor: pointer;
+      border: 0;
+      background: transparent;
+      color: #9CA3AF;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    .vp-btn.active {
+      background: #2C333C;
+      color: #FFFFFF;
+    }
+
+    .lab-open-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: #7DD3FC;
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid #323942;
+    }
+    .lab-open-link:hover { background: #22272E; }
+
+    .lab-stage {
+      padding: 28px 16px 36px;
+      display: flex;
+      justify-content: center;
+      background: #0E1114;
+    }
+
+    .lab-frame {
+      width: 680px;
+      max-width: 100%;
+      height: 760px;
+      border: 1px solid #2A3038;
+      border-radius: 12px;
+      background: #FFFFFF;
+      transition: width 0.2s ease;
+    }
+
+    .lab-frame.mobile {
+      width: 390px;
+    }
+
+    /* Capabilities & Application Summary */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .cap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .cap-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .cap-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 48px 0 64px;
+    }
+
+    .footer-card {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-card h2 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+
+    .footer-card p {
+      margin: 0;
+      color: #CBD5E1;
+      max-width: 56ch;
+      font-size: 15px;
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-light {
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    .btn-light:hover { background: #E5E7EB; }
+
+    .btn-outline-light {
+      background: transparent;
+      border-color: #4B5563;
+      color: #FFFFFF;
+    }
+    .btn-outline-light:hover { border-color: #FFFFFF; }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(11, 13, 16, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox[hidden] { display: none; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 1120px;
+      max-height: 92vh;
+      width: 100%;
+      background: #14171A;
+      border-radius: 16px;
+      border: 1px solid #2D333B;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 18px;
+      background: #1C2025;
+      color: #FFFFFF;
+      font-size: 14px;
+    }
+
+    .lightbox-close {
+      cursor: pointer;
+      border: 1px solid #3C444D;
+      background: #14171A;
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .lightbox-body {
+      overflow: auto;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      max-height: calc(92vh - 56px);
+    }
+
+    .lightbox-body img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .media-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .media-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cap-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 0 18px; }
+      .hero { padding: 40px 0; }
+      .hero-facts { grid-template-columns: 1fr; }
+      .specimen-grid { grid-template-columns: 1fr; }
+      .case-block { padding: 20px; }
+      .media-grid-2, .media-grid-3, .media-grid-4 { grid-template-columns: 1fr; }
+      .footer-card { padding: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">IP</span>
+        <span>Imam Padilah</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Selected Work</a>
+        <a href="#html-lab">Live HTML Emails</a>
+        <a href="#capabilities">Capabilities</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="assets/IP-Creative-Ecommerce-Portfolio.pdf" download>Download PDF</a>
+        <a class="btn btn-primary" href="#contact">Available for Hire</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Available for freelance &amp; remote contract (10–25 hrs/week)
+          </div>
+          <h1>
+            Ecommerce design built for <span class="serif-accent">conversion</span>, clarity, and inbox craft.
+          </h1>
+          <p class="hero-copy">
+            I design retention email systems, Meta paid social A/B creatives, Shopify and Amazon PDP graphics, and nutrition packaging labels—paired with clean, Outlook-safe responsive HTML/CSS templates.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#work">Explore Case Studies</a>
+            <a class="btn btn-secondary" href="#html-lab">Inspect Live HTML Emails</a>
+          </div>
+          <div class="hero-facts">
+            <div class="fact-item">
+              <strong>Email &amp; Klaviyo</strong>
+              <span>Campaigns, welcome, winback &amp; HTML</span>
+            </div>
+            <div class="fact-item">
+              <strong>Paid Social &amp; PDP</strong>
+              <span>A/B hooks, product &amp; comparison graphics</span>
+            </div>
+            <div class="fact-item">
+              <strong>CPG &amp; Labels</strong>
+              <span>Supplement facts &amp; packaging formatting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="specimen-grid" aria-label="Featured portfolio previews">
+          <button type="button" class="specimen-tile tall" data-lightbox-src="assets/shot-06-purewell-cpg-ad-pdp-1600x1200.png" data-lightbox-title="PUREWELL Nutrition — CPG Paid Social &amp; PDP Feature Graphic">
+            <img src="assets/shot-06-purewell-cpg-ad-pdp-1600x1200.png" alt="PUREWELL protein jar static ad and Shopify PDP graphic">
+            <span class="specimen-caption">PUREWELL CPG + PDP</span>
+          </button>
+          <div class="specimen-stack">
+            <button type="button" class="specimen-tile" data-lightbox-src="assets/shot-01-overview-1600x1200.png" data-lightbox-title="PAWKIN — 6-Flow Klaviyo DTC Email System">
+              <img src="assets/shot-01-overview-1600x1200.png" alt="PAWKIN Klaviyo DTC email campaign showcase">
+              <span class="specimen-caption">PAWKIN Email Flows</span>
+            </button>
+            <button type="button" class="specimen-tile" data-lightbox-src="assets/shot-07-purewell-label-email-1600x1200.png" data-lightbox-title="PUREWELL — Supplement Facts Label Update &amp; Launch Email">
+              <img src="assets/shot-07-purewell-label-email-1600x1200.png" alt="FDA-style Supplement Facts label and product launch email">
+              <span class="specimen-caption">Supplement Facts + Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Selected Case Studies &amp; Visual Work</h2>
+            <p>Click any panel to inspect full-resolution typography, nutrition tables, email hierarchy, and ad variations.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter case studies">
+            <button type="button" class="filter-btn active" data-filter="all">All Work</button>
+            <button type="button" class="filter-btn" data-filter="email">Email Systems</button>
+            <button type="button" class="filter-btn" data-filter="social">Paid Social</button>
+            <button type="button" class="filter-btn" data-filter="cpg">PDP &amp; Labels</button>
+            <button type="button" class="filter-btn" data-filter="branding">Social &amp; Brand</button>
+          </div>
+        </div>
+
+        <div class="cases-stack">
+          <!-- Case 1: PUREWELL Nutrition (Wellness / CPG) -->
+          <article class="case-block" data-cats="cpg social email">
+            <div class="case-top">
+              <div>
+                <div class="case-meta-tags">
+                  <span class="pill cpg">Wellness &amp; CPG Nutrition</span>
+                  <span class="pill">Paid Social</span>
+                  <span class="pill">PDP Graphics</span>
+                  <span class="pill">Supplement Facts Label</span>
+                </div>
+                <h3 class="case-title">PUREWELL Nutrition — CPG Ad, PDP, Label &amp; Launch Email</h3>
+                <p class="case-desc">
+                  End-to-end consumer nutrition kit built for grass-fed whey protein: AI-assisted studio product photography with crisp overlaid packaging copy, a dark-surface Shopify/Amazon PDP infographic, an FDA-style Supplement Facts panel update, and a matching Klaviyo launch email.
+                </p>
+              </div>
+            </div>
+            <div class="media-grid-2">
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-06-purewell-cpg-ad-pdp-1600x1200.png" data-lightbox-title="PUREWELL — Paid Social Static Ad + PDP Feature Graphic">
+                  <img src="assets/shot-06-purewell-cpg-ad-pdp-1600x1200.png" loading="lazy" alt="PUREWELL Paid Social Ad and Shopify Amazon PDP Graphic">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Paid Social Ad + PDP Infographic</strong>
+                  Macro callouts, clean ingredient pills, and 4-card athlete benefit grid.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-07-purewell-label-email-1600x1200.png" data-lightbox-title="PUREWELL — Supplement Facts Label Update &amp; Launch Email">
+                  <img src="assets/shot-07-purewell-label-email-1600x1200.png" loading="lazy" alt="PUREWELL Supplement Facts table formatting and Klaviyo launch email">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Supplement Facts Update + Launch Email</strong>
+                  Detail-oriented tabular nutrition formatting, allergen disclosure, and launch send.
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case 2: PAWKIN Pet DTC -->
+          <article class="case-block" data-cats="email social">
+            <div class="case-top">
+              <div>
+                <div class="case-meta-tags">
+                  <span class="pill dtc">Pet E-Commerce DTC</span>
+                  <span class="pill">6 Klaviyo Email Flows</span>
+                  <span class="pill">Meta A/B Static Ads</span>
+                  <span class="pill">HTML/CSS Ready</span>
+                </div>
+                <h3 class="case-title">PAWKIN Harness Co. — Klaviyo Retention System &amp; Paid Social Variations</h3>
+                <p class="case-desc">
+                  Full-funnel DTC campaign system pairing 6 modular lifecycle emails (pain-point story, dynamic <code>{{ person.email }}</code> discount flow, 3-gift bundle, 80,000+ review proof, comparison matrix, and 48-hour winback) with 3 1080×1080 Paid Social A/B creative variants.
+                </p>
+              </div>
+            </div>
+            <div class="media-grid-3">
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-01-overview-1600x1200.png" data-lightbox-title="PAWKIN — Full 6-Flow Klaviyo Email System Overview">
+                  <img src="assets/shot-01-overview-1600x1200.png" loading="lazy" alt="PAWKIN 6-flow email showcase overview">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>System Overview</strong>
+                  Photorealistic lifestyle art &amp; 3-column campaign grid.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-02-welcome-hero-1600x1200.png" data-lightbox-title="PAWKIN — Welcome &amp; Hero Product Story Flows">
+                  <img src="assets/shot-02-welcome-hero-1600x1200.png" loading="lazy" alt="PAWKIN Summer Heat and 15% Off Welcome Email">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Welcome &amp; Product Story</strong>
+                  Heat-safety hook paired with dynamic Klaviyo merge tags.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-03-gifts-comparison-1600x1200.png" data-lightbox-title="PAWKIN — Free Gifts Stack &amp; Us vs. Them Comparison">
+                  <img src="assets/shot-03-gifts-comparison-1600x1200.png" loading="lazy" alt="PAWKIN 3 Free Gifts and Comparison Matrix emails">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Gifts &amp; Comparison Matrix</strong>
+                  3-tier gift stack and scannable feature comparison table.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-04-social-winback-html-1600x1200.png" data-lightbox-title="PAWKIN — Social Proof, 48h Winback &amp; HTML Code Proof">
+                  <img src="assets/shot-04-social-winback-html-1600x1200.png" loading="lazy" alt="PAWKIN Social Proof Winback and HTML code snippet">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Retention + Production HTML</strong>
+                  80K+ reviews, 48h urgency winback, and 600px table code.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-05-paid-social-ads-1600x1200.png" data-lightbox-title="PAWKIN — Paid Social A/B Test Showcase (3 Variants)">
+                  <img src="assets/shot-05-paid-social-ads-1600x1200.png" loading="lazy" alt="PAWKIN Paid Social A/B test showcase">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Paid Social A/B Testing Overview</strong>
+                  Three conversion angles sharing one promo funnel.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/shot-00-portfolio-cover-1600x1200.png" data-lightbox-title="Ecommerce Portfolio Cover Summary">
+                  <img src="assets/shot-00-portfolio-cover-1600x1200.png" loading="lazy" alt="IP Creative Ecommerce Portfolio cover slide">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Case Study Index Deck</strong>
+                  Downloadable inside the full 8-page PDF portfolio.
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="sub-strip-title">Individual 1080×1080 Meta / Instagram Static Ad Creatives (A/B Variations)</div>
+            <div class="media-grid-3">
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger square" data-lightbox-src="assets/ad-01-hook-1080x1080.png" data-lightbox-title="Variant A — Pain-Point Hook (1080×1080)">
+                  <img src="assets/ad-01-hook-1080x1080.png" loading="lazy" alt="Variant A Pain-Point Hook square ad">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Variant A — Pain-Point Hook</strong>
+                  Dark gradient scrim, benefit chips &amp; high-contrast CTA.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger square" data-lightbox-src="assets/ad-02-social-offer-1080x1080.png" data-lightbox-title="Variant B — Social Proof + Offer Sticker (1080×1080)">
+                  <img src="assets/ad-02-social-offer-1080x1080.png" loading="lazy" alt="Variant B Social Proof and 15% Off square ad">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Variant B — Quote &amp; Offer Sticker</strong>
+                  Customer review lead + 15% off beach lifestyle framing.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger square" data-lightbox-src="assets/ad-03-comparison-1080x1080.png" data-lightbox-title="Variant C — Us vs. Regular Collar Comparison (1080×1080)">
+                  <img src="assets/ad-03-comparison-1080x1080.png" loading="lazy" alt="Variant C Comparison table square ad">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Variant C — Us vs. Them Matrix</strong>
+                  Split trail photography + 3-row feature matrix.
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case 3: Multi-Brand Email & SOLA Wellness -->
+          <article class="case-block" data-cats="email cpg">
+            <div class="case-top">
+              <div>
+                <div class="case-meta-tags">
+                  <span class="pill cpg">Beverage &amp; Wellness CPG</span>
+                  <span class="pill">Skincare &amp; Editorial</span>
+                  <span class="pill">9+ Multi-Brand Campaigns</span>
+                </div>
+                <h3 class="case-title">SOLA Botanicals &amp; Multi-Brand Newsletter Showcase</h3>
+                <p class="case-desc">
+                  Cross-industry email systems spanning functional beverages (<em>SOLA</em> Zero Sugar comparison &amp; best-seller blocks), beauty &amp; fragrance (<em>Amarey</em>, <em>Lumière Paris</em>, <em>Aura Botanica</em>), culinary digests, daily news briefings, and creator hardware launches.
+                </p>
+              </div>
+            </div>
+            <div class="media-grid-3">
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger tall-preview" data-lightbox-src="assets/sola-wellness-email-design.png" data-lightbox-title="SOLA Botanicals — Beverage DTC Email System">
+                  <img src="assets/sola-wellness-email-design.png" loading="lazy" alt="SOLA Botanicals Zero Sugar beverage email campaigns">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>SOLA Botanicals (Beverage CPG)</strong>
+                  Zero-sugar positioning, customer quotes &amp; 4-SKU bestseller grid.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger" data-lightbox-src="assets/behance-newsletter-cover.png" data-lightbox-title="Multi-Brand Email &amp; Newsletter Portfolio Cover">
+                  <img src="assets/behance-newsletter-cover.png" loading="lazy" alt="Imam Padilah Multi-Brand Email and Newsletter Cover">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>Multi-Brand Series Cover</strong>
+                  Editorial, culinary, skincare, wellness &amp; tech campaigns.
+                </figcaption>
+              </figure>
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger tall-preview" data-lightbox-src="assets/behance-newsletter-showcase.png" data-lightbox-title="8 Multi-Brand Email Campaigns — Full Vertical Showcase">
+                  <img src="assets/behance-newsletter-showcase.png" loading="lazy" alt="8 Multi-brand email and newsletter designs showcase">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>8 Full-Length Campaigns</strong>
+                  Click to zoom and inspect typography &amp; section rhythm.
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Case 4: Visual Branding & Social Media Carousels -->
+          <article class="case-block" data-cats="branding social">
+            <div class="case-top">
+              <div>
+                <div class="case-meta-tags">
+                  <span class="pill">Visual Branding</span>
+                  <span class="pill">Organic &amp; Paid Social</span>
+                  <span class="pill">CTR Strategy</span>
+                </div>
+                <h3 class="case-title">Studio Karya — Brand Storytelling &amp; Social Ad Carousels</h3>
+                <p class="case-desc">
+                  High-contrast yellow-and-black editorial carousel series engineered for visual hooks in the first 1.5 seconds, retargeting clarity, tone-of-voice communication, and social engagement.
+                </p>
+              </div>
+            </div>
+            <div class="media-grid-2">
+              <figure class="shot-card">
+                <button type="button" class="shot-trigger tall-preview" data-lightbox-src="assets/graphic-design-portfolio-showcase.png" data-lightbox-title="Studio Karya — 12-Panel Graphic &amp; Social Media Showcase">
+                  <img src="assets/graphic-design-portfolio-showcase.png" loading="lazy" alt="Studio Karya 12-panel Instagram and visual branding carousels">
+                </button>
+                <figcaption class="shot-cap">
+                  <strong>12-Panel Carousel Grid (Click to Expand Full Board)</strong>
+                  Covers Slogan Strategy, Retargeting, Visual Branding, Engagement &amp; Ad ROI.
+                </figcaption>
+              </figure>
+              <div style="display:flex; flex-direction:column; justify-content:center; padding:8px 12px;">
+                <h4 style="margin:0 0 12px; font-size:18px;">What this demonstrates for performance teams</h4>
+                <ul style="margin:0; padding-left:20px; color:var(--ink-secondary); font-size:15px; line-height:1.75;">
+                  <li>Strong visual contrast and typographic hierarchy tuned for fast mobile thumb-stops.</li>
+                  <li>Clear translation of marketing concepts (retargeting, CTR hooks, brand tone) into clean graphics.</li>
+                  <li>Seamless adaptation across portrait social feeds, square ads, and responsive email blocks.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive HTML Email Studio -->
+    <section class="section" id="html-lab">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Live Coded Responsive HTML Emails</h2>
+            <p>Not just static mockups—every template below is hand-coded with nested tables, inline CSS, Outlook MSO VML buttons, and dark-mode fallbacks. Switch templates or toggle Desktop vs. Mobile.</p>
+          </div>
+          <a class="btn btn-secondary" href="emails/preview.html" target="_blank" rel="noopener">Open Full QA Studio</a>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-toolbar">
+            <div class="lab-tabs" role="tablist" aria-label="HTML Email Templates">
+              <button type="button" class="lab-tab active" data-email-src="emails/template-klaviyo-dtc.html">Klaviyo DTC Promo</button>
+              <button type="button" class="lab-tab" data-email-src="emails/email-template.html">Tech Product Launch</button>
+              <button type="button" class="lab-tab" data-email-src="emails/template-newsletter.html">Weekly Newsletter</button>
+              <button type="button" class="lab-tab" data-email-src="emails/template-transactional.html">Order Transactional</button>
+            </div>
+            <div class="lab-controls">
+              <div class="vp-toggle" role="group" aria-label="Viewport size">
+                <button type="button" class="vp-btn active" data-vp="desktop">Desktop 680px</button>
+                <button type="button" class="vp-btn" data-vp="mobile">Mobile 390px</button>
+              </div>
+              <a id="labRawLink" class="lab-open-link" href="emails/template-klaviyo-dtc.html" target="_blank" rel="noopener">Open Raw HTML</a>
+            </div>
+          </div>
+          <div class="lab-stage">
+            <iframe id="labFrame" class="lab-frame" src="emails/template-klaviyo-dtc.html" title="Live Responsive HTML Email Preview"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Core Ecommerce &amp; Production Workflow</h2>
+            <p>Combining high visual taste with speed, detail-oriented packaging QA, and modern AI creative tools.</p>
+          </div>
+        </div>
+        <div class="cap-grid">
+          <div class="cap-card">
+            <h3>Email Design &amp; HTML Build</h3>
+            <p>Full lifecycle flows (welcome, winback, comparison, social proof), Klaviyo personalization tags, plus responsive 600px HTML/CSS ready for major ESPs.</p>
+          </div>
+          <div class="cap-card">
+            <h3>Paid Social &amp; PDP Creatives</h3>
+            <p>Thumb-stopping static ads, structured A/B variations (pain hook vs. social proof vs. comparison), and clean Shopify/Amazon product feature graphics.</p>
+          </div>
+          <div class="cap-card">
+            <h3>Label Formatting &amp; AI Fluency</h3>
+            <p>Detail-oriented nutrition and supplement facts updates paired with AI-assisted photorealistic lifestyle generation and rapid concept iteration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-footer" id="contact">
+      <div class="wrap">
+        <div class="footer-card">
+          <div>
+            <h2>Ready for your team or test project</h2>
+            <p>
+              Based in Indonesia (UTC+7) with flexible async turnaround for US &amp; European teams. Download the PDF summary or browse my Dribbble profile below.
+            </p>
+          </div>
+          <div class="footer-actions">
+            <a class="btn btn-light" href="assets/IP-Creative-Ecommerce-Portfolio.pdf" download>Download 8-Page PDF</a>
+            <a class="btn btn-outline-light" href="https://dribbble.com/imampadilah" target="_blank" rel="noopener">Dribbble Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <strong id="lightboxTitle">Preview</strong>
+        <button type="button" class="lightbox-close" id="lightboxClose">Close (Esc)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Category filter
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var caseBlocks = document.querySelectorAll('.case-block');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          caseBlocks.forEach(function (block) {
+            var cats = (block.getAttribute('data-cats') || '').split(' ');
+            block.hidden = !(f === 'all' || cats.indexOf(f) !== -1);
+          });
+        });
+      });
+
+      // Live HTML email lab tabs & viewport toggle
+      var labTabs = document.querySelectorAll('.lab-tab');
+      var labFrame = document.getElementById('labFrame');
+      var labRawLink = document.getElementById('labRawLink');
+      labTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var src = tab.getAttribute('data-email-src');
+          labTabs.forEach(function (t) { t.classList.remove('active'); });
+          tab.classList.add('active');
+          labFrame.src = src;
+          labRawLink.href = src;
+        });
+      });
+
+      var vpBtns = document.querySelectorAll('.vp-btn');
+      vpBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var vp = btn.getAttribute('data-vp');
+          vpBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          labFrame.classList.toggle('mobile', vp === 'mobile');
+        });
+      });
+
+      // Lightbox modal
+      var lightbox = document.getElementById('lightbox');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxTitle = document.getElementById('lightboxTitle');
+      var lightboxClose = document.getElementById('lightboxClose');
+      var lastFocus = null;
+
+      function closeLightbox() {
+        lightbox.hidden = true;
+        lightboxImg.src = '';
+        if (lastFocus) { lastFocus.focus(); }
+      }
+
+      document.querySelectorAll('[data-lightbox-src]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          lastFocus = trigger;
+          lightboxImg.src = trigger.getAttribute('data-lightbox-src');
+          lightboxImg.alt = trigger.getAttribute('data-lightbox-title') || '';
+          lightboxTitle.textContent = trigger.getAttribute('data-lightbox-title') || 'Preview';
+          lightbox.hidden = false;
+          lightboxClose.focus();
+        });
+      });
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) { closeLightbox(); }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lightbox.hidden) { closeLightbox(); }
+      });
+    })();
+  </script>
+</body>
+</html>
